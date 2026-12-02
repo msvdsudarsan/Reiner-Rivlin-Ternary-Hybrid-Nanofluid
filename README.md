@@ -18,6 +18,11 @@ The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, 
 | Figures | `python/make_primary_figures.py` | `figures/*.pdf` |
 | Assumed laboratory disk | `python/application_example.py` | printed |
 | Rheometry workflow (synthetic inputs) | `python/rheometry_workflow.py` | printed |
+| Flow for the measured PDMS inputs at 300 rpm | `python/pdms_flow.py` | `data/pdms_flow.csv` |
+| Wall-minimum check on a 56-case (K, S) grid | `python/wall_minimum_grid.py` (optional, about 10 minutes) | `data/verification/wall_minimum_grid.csv` |
+| Onset of the interior minimum of F for small \|K\| without suction | `python/wall_min_onset.py` (optional) | `data/verification/wall_min_onset.csv` |
+| Follow-up of the 13 grid cases that stopped early (all reach 0.99 lambda_c, or 0.981 for one) | `python/wall_minimum_followup.py` (optional, about 30 minutes) | `data/verification/wall_minimum_followup.csv` |
+| Wall-minimum figure for K = -0.02, S = 0 (interior dip between 0.16 and 0.64 lambda_c) | `python/make_wall_minimum_figure.py` (optional, about 5 minutes) | `figures/wall_minimum.pdf`, `data/verification/wall_dip_K002_S0.csv` |
 | Symbolic derivation | `python/symbolic_derivation/pressure_compatibility.py`, `second_order_check.py` | printed |
 
 `python/compatible_model.py` holds the solver (`solve_bvp` with continuation) and the Chebyshev stability computation.

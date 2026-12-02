@@ -1,11 +1,11 @@
 # Reproducibility report
 
-Everything below was run from the repository root with Python 3.13, NumPy, SciPy, Matplotlib and SymPy. Raw output of the full run is in `logs/run_all.log`.
+Everything below was run from the repository root with Python 3.13, NumPy, SciPy, Matplotlib and SymPy. The standard run (`python python/run_all.py`) executes five scripts: `primary_results.py`, `make_primary_figures.py`, `application_example.py`, `rheometry_workflow.py` and `pdms_flow.py`. `logs/run_all.log` records the output of all five (the first four from one `run_all.py` execution, `pdms_flow.py` from a separate command). The extended run `python python/run_all.py --full` was not run for this report.
 
 | Item | Command | Result |
 |---|---|---|
-| Full workflow | `python python/run_all.py` | completed without error; regenerates `data/compatible_*.csv`, the figures, the disk example and the rheometry workflow |
-| Tests | `python -m pytest tests` | 4 passed (Newtonian limit, coincidence of closures at K = 0, closures differ at K > 0, minimum of 1 - 2KF at the wall for K < 0) |
+| Standard workflow | `python python/run_all.py` | all five scripts completed without error (output in `logs/run_all.log`); regenerates `data/compatible_*.csv`, the figures, the disk example and the rheometry workflow |
+| Tests | `python -m pytest tests` | 5 passed (Newtonian limit, coincidence of closures at K = 0, closures differ at K > 0, minimum of 1 - 2KF at the wall for K < 0, local wall scaling) |
 | Symbolic check | `python python/symbolic_derivation/pressure_compatibility.py` | radial numerator F^2 - G^2 + HF' + K(F'^2 + 3G'^2); axial component fixes P_0 |
 | Newtonian limit | tests | F'(0) = 0.5102, -G'(0) = 0.6159, -H(inf) = 0.8845 within 5e-5 |
 
@@ -23,3 +23,15 @@ Run time of the optional script is about an hour on two cores.
 - Parameter switching (python/parameter_continuation.py, data/verification/parameter_switch_continuation.csv): F'(0) imposed and lambda unknown, for the eleven cases. |lambda| increased monotonically with F'(0) in all cases (58-90 steps; F'(0) up to 125-625; eps down to 5e-5-1.6e-3). No fold over this range; a turning point beyond it is not excluded.
 - Design envelope (python/make_design_envelope.py, figures/design_envelope.pdf): admissible product Omega|lambda| < 1/(2 tau_2).
 - Tests: python3 -m pytest -q tests
+
+## Added checks
+
+| Check | Command | Result |
+|---|---|---|
+| Flow for the four measured PDMS inputs at 300 rpm, S = 0 | `python python/pdms_flow.py` | `data/pdms_flow.csv`; PDMS 20, 30, 100 within 0.25 per cent of the Newtonian G'(0); PDMS 600 reaches lambda = -0.23 |
+| Wall-minimum grid, 56 cases of (K, S) | `python python/wall_minimum_grid.py` (about 10 minutes) | `data/verification/wall_minimum_grid.csv`; 43 cases reach 0.99 lambda_c with the wall as minimum of F; the other 13 stopped early and are followed up below |
+| Onset of the interior minimum | `python python/wall_min_onset.py` | `data/verification/wall_min_onset.csv` |
+| Follow-up of the 13 early-stopped cases | `python python/wall_minimum_followup.py` (about 30 minutes) | `data/verification/wall_minimum_followup.csv`; 12 reach 0.99 lambda_c, K = -0.02, S = 1 reaches 0.981 (time limit); wall is the minimum at the last point in all 13 |
+| Interior dip for K = -0.02, S = 0 | `python python/make_wall_minimum_figure.py` (about 5 minutes) | `figures/wall_minimum.pdf`, `data/verification/wall_dip_K002_S0.csv`; wall is not the minimum for 0.16 to 0.64 lambda_c (depth at most 0.19), and is the minimum again beyond |
+
+`python python/run_all.py` runs the default steps including `pdms_flow.py`; `python python/run_all.py --full` adds the long checks.
