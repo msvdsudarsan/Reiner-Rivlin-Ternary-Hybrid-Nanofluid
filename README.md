@@ -1,6 +1,6 @@
 # Reiner-Rivlin rotating-disk computational archive
 
-Code and data for the manuscript "Regularity termination of the Reiner-Rivlin rotating-disk similarity reduction governed by the second normal-stress coefficient".
+Code and data for the manuscript "Pressure-Compatible Reiner-Rivlin Flow over a Shrinking Rotating Disk: A Rheometry-Linked Regularity Criterion and Wall-Shear Effects".
 
 ## What is computed
 
@@ -9,7 +9,11 @@ The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, 
 | Quantity | Script | Output |
 |---|---|---|
 | Wall shear, both closures | `python/primary_results.py` | `data/compatible_closure_comparison.csv`, `data/compatible_baseline_and_positive_K.csv` |
-| Critical rate 1/(2K), eleven cases | `python/primary_results.py` | `data/compatible_critical_rates.csv` |
+| Continuation samples approaching 1/(2K), eleven cases (the last gap is the prescribed stopping step, not an error estimate) | `python/primary_results.py` | `data/compatible_critical_rates.csv` |
+| Verification: near-boundary offsets, F(eta)-F(0) profile check, momentum residual of the three original equations | `python/verification_checks.py` (optional, about an hour) | `data/verification/*.csv` |
+| Local wall analysis (exponents of F'(0) and wall shear near lambda_c) | `python/local_wall_analysis.py` | `data/verification/local_wall_scaling.csv` |
+| Parameter-switching continuation (fold check) | `python/parameter_continuation.py` (optional, long) | `data/verification/parameter_switch_continuation.csv` |
+| Design envelope for disk devices | `python/make_design_envelope.py` | `figures/design_envelope.pdf` |
 | Stability to similarity-preserving perturbations | `python/primary_results.py`, `python/make_primary_figures.py` | `data/compatible_stability.csv`, `data/compatible_growth_rate_curves.csv` |
 | Figures | `python/make_primary_figures.py` | `figures/*.pdf` |
 | Assumed laboratory disk | `python/application_example.py` | printed |
