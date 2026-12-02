@@ -15,6 +15,7 @@ The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, 
 | Parameter-switching continuation (fold check) | `python/parameter_continuation.py` (optional, long) | `data/verification/parameter_switch_continuation.csv` |
 | Design envelope for disk devices | `python/make_design_envelope.py` | `figures/design_envelope.pdf` |
 | Stability to similarity-preserving perturbations | `python/primary_results.py`, `python/make_primary_figures.py` | `data/compatible_stability.csv`, `data/compatible_growth_rate_curves.csv` |
+| Comparison of the reduced equations with the corrected two-disk equations of Noor-e-Sakha and Mustafa (2025) | `python python/check_literature_mapping.py` | printed identities (axial r^2 term, radial equation, difference to the zero-gradient numerator) |
 | Figures | `python/make_primary_figures.py` | `figures/*.pdf` |
 | Assumed laboratory disk | `python/application_example.py` | printed |
 | Rheometry workflow (synthetic inputs) | `python/rheometry_workflow.py` | printed |
