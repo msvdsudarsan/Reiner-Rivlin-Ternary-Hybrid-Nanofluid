@@ -38,3 +38,7 @@ python -m pytest tests
 ## Notes
 
 `REPRODUCIBILITY_REPORT.md` lists what was run and what agreed. `REFERENCE_VERIFICATION.md` and `data/reference_audit_ledger.csv` record how the citations were checked. The code is released under the MIT licence.
+
+## Archive
+
+This release is archived on Zenodo: https://doi.org/10.5281/zenodo.24757001
