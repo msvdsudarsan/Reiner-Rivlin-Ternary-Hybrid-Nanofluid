@@ -2,6 +2,9 @@
 
 Code and data for the manuscript "Pressure-Compatible Reiner-Rivlin Flow over a Shrinking Rotating Disk: A Rheometry-Linked Regularity Criterion and Wall-Shear Effects".
 
+Repository: https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid
+Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.24757001
+
 ## What is computed
 
 The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, shrinking disk, with the pressure field that satisfies all three momentum components (compatible closure) and with the common zero-gradient closure for comparison. The dimensionless cross-viscosity is K = Psi_2 Omega / eta_0.
