@@ -19,7 +19,7 @@ The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, 
 | Design envelope for disk devices | `python/make_design_envelope.py` | `figures/design_envelope.pdf` |
 | Stability to similarity-preserving perturbations | `python/primary_results.py`, `python/make_primary_figures.py` | `data/compatible_stability.csv`, `data/compatible_growth_rate_curves.csv` |
 | Comparison of the reduced equations with the corrected two-disk equations of Noor-e-Sakha and Mustafa (2025) | `python python/check_literature_mapping.py` | printed identities (axial r^2 term, radial equation, difference to the zero-gradient numerator) |
-| Figures | `python/make_primary_figures.py` | `figures/*.pdf` |
+| Fig. 1 and quick-look figures | `python/make_primary_figures.py` | `figures/negative_K_boundary.pdf`, `figures/regime_map.pdf`, `figures/regularity_collapse.pdf`, `figures/stability_default_grid.pdf` |
 | Assumed laboratory disk | `python/application_example.py` | printed |
 | Rheometry workflow (synthetic inputs) | `python/rheometry_workflow.py` | printed |
 | Flow for the measured PDMS inputs at 300 rpm | `python/pdms_flow.py` | `data/pdms_flow.csv` |
@@ -40,6 +40,8 @@ pip install -r requirements.txt
 python python/run_all.py
 python -m pytest tests
 ```
+
+The default run executes seven scripts and takes about six minutes on four cores; `logs/run_all.log` is the output of one such run. `python python/run_all.py --full` adds the long checks.
 
 ## Notes
 
@@ -70,5 +72,7 @@ so it is treated as a discretisation artefact. The converged result is quoted on
 | Fig. 4 (stability) | `python/make_stability_uncertainty_figures.py` (writes `stability_corrected.pdf` and `data/growth_rate_curves_extended.csv`; several minutes) |
 | Literature benchmark, K = 1.5, lambda = -2.4, S = 5.6 | `python/literature_benchmark.py` (2.5190 / 4.0383 / 0.6390, see REPRODUCIBILITY_REPORT.md) |
 | Fig. 5 (wall minimum, K = -0.02, S = 0) | `python/make_wall_minimum_figure.py` |
+| Table 7 and Fig. 6 (torque on a contracting disk, PDMS inputs) | `python/make_torque_figure.py` |
+| Table 8 (contraction rate of torque sign change) | `python/torque_reversal.py` |
 
 Note on the repository name: it refers to an earlier project. Everything in this archive belongs to the manuscript named above.
