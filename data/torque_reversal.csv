@@ -1,0 +1,19 @@
+K,L,lambda_T,lambda_T_over_lambda_c,status
+0.0,30.0,-0.4861,,sign change
+0.0,45.0,-0.4861,,sign change
+-0.1,30.0,-0.4850,0.097,sign change
+-0.1,45.0,-0.4850,0.097,sign change
+-0.25,30.0,-0.4803,0.240,sign change
+-0.25,45.0,-0.4803,0.240,sign change
+-0.5,30.0,-0.4605,0.460,sign change
+-0.5,45.0,-0.4605,0.460,sign change
+-1.0,30.0,-0.3748,0.750,sign change
+-1.0,45.0,-0.3748,0.750,sign change
+-1.5,30.0,-0.2883,0.865,sign change
+-1.5,45.0,-0.2883,0.865,sign change
+-2.0,30.0,-0.2283,0.913,sign change
+-2.0,45.0,-0.2283,0.913,sign change
+-2.5,30.0,-0.1876,0.938,sign change
+-2.5,45.0,-0.1876,0.938,sign change
+-3.0,30.0,-0.1587,0.952,sign change
+-3.0,45.0,-0.1587,0.952,sign change

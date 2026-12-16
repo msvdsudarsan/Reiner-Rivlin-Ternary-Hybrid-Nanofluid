@@ -1,6 +1,6 @@
 # Reiner-Rivlin rotating-disk computational archive
 
-Code and data for the manuscript "Wall impasse and torque loss in pressure-compatible Reiner-Rivlin swirling flow over contracting surfaces".
+Code and data for the manuscript "Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk".
 
 Repository: https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid
 Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.24757000
@@ -28,6 +28,7 @@ The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, 
 | Follow-up of the 13 grid cases that stopped early (all reach 0.99 lambda_c, or 0.981 for one) | `python/wall_minimum_followup.py` (optional, about 30 minutes) | `data/verification/wall_minimum_followup.csv` |
 | Wall-minimum figure for K = -0.02, S = 0 (interior dip between 0.16 and 0.64 lambda_c) | `python/make_wall_minimum_figure.py` (optional, about 5 minutes) | `figures/wall_minimum.pdf`, `data/verification/wall_dip_K002_S0.csv` |
 | Torque on a contracting disk with measured PDMS inputs (torque table and Fig. 6) | `python/make_torque_figure.py` | `data/torque_contracting.csv`, `figures/torque_contracting.pdf` |
+| Contraction rate of torque sign change against K | `python/torque_reversal.py` | `data/torque_reversal.csv` |
 | Symbolic derivation | `python/symbolic_derivation/pressure_compatibility.py`, `second_order_check.py` | printed |
 
 `python/compatible_model.py` holds the solver (`solve_bvp` with continuation) and the Chebyshev stability computation.

@@ -40,3 +40,5 @@ Run time of the optional script is about an hour on two cores.
 Regeneration. `python/run_all.py` runs the default tables and primary figures only. Run `literature_benchmark.py`, `make_design_envelope.py`, `make_stability_uncertainty_figures.py` and `stability_extension.py` separately (see the table in README.md). requirements.txt gives minimum versions; an exact-version file for the numerical stack is in requirements-lock.txt.
 
 Contracting-disk torque with measured PDMS inputs: `python python/make_torque_figure.py` writes `data/torque_contracting.csv` and `figures/torque_contracting.pdf` (also run by `run_all.py`). PDMS 600 torque changes sign at lambda = -0.213.
+
+Torque sign change against K: `python python/torque_reversal.py` writes `data/torque_reversal.csv`. Newtonian value lambda = -0.486; values agree to four decimals for domain lengths 30 and 45.
