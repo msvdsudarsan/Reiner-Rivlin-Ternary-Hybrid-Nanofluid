@@ -1,6 +1,6 @@
 # Reproducibility report
 
-Everything below was run from the repository root with Python 3.13, NumPy, SciPy, Matplotlib and SymPy. The standard run (`python python/run_all.py`) executes five scripts: `primary_results.py`, `make_primary_figures.py`, `application_example.py`, `rheometry_workflow.py` and `pdms_flow.py`. `logs/run_all.log` records the output of all five (the first four from one `run_all.py` execution, `pdms_flow.py` from a separate command). The extended run `python python/run_all.py --full` was not run for this report.
+Everything below was run from the repository root with Python 3.13, NumPy, SciPy, Matplotlib and SymPy. The standard run (`python python/run_all.py`) executes six scripts: `primary_results.py`, `make_primary_figures.py`, `application_example.py`, `rheometry_workflow.py`, `pdms_flow.py` and `make_torque_figure.py`. `logs/run_all.log` records the output of all five (the first four from one `run_all.py` execution, `pdms_flow.py` from a separate command). The extended run `python python/run_all.py --full` was not run for this report.
 
 | Item | Command | Result |
 |---|---|---|
@@ -11,7 +11,7 @@ Everything below was run from the repository root with Python 3.13, NumPy, SciPy
 
 Comparison with the manuscript: the wall derivatives, the eleven critical rates, the stability rows, the disk example (torque +0.17 %, entrainment +1.78 %, rim shear rate 905 1/s) and the rheometry intervals printed in `logs/run_all.log` are the values quoted in the manuscript and the Supplementary Material.
 
-Limits. A recheck at tolerance 1e-10 converged for only one of eleven compatible cases near termination, so those values are quoted at 1e-8; the gap to 1/(2K) reflects the continuation step. Wall attainment and the absence of a fold are numerical evidence, not proofs. No published solution of the compatible problem exists to compare with; the zero-gradient limit reproduces the published first branch at K = 1.5, lambda = -2.4, S = 5.6 (F'(0) = 2.5190). The environment was not pinned to a lock file. The Chebyshev stability computation uses strict decaying conditions; earlier thresholds obtained with a relaxed far-field condition are withdrawn.
+Limits. A recheck at tolerance 1e-10 converged for only one of eleven compatible cases near termination, so those values are quoted at 1e-8; the gap to 1/(2K) reflects the continuation step. Wall attainment and the absence of a fold are numerical evidence, not proofs. No published solution of the compatible problem exists to compare with; at K = 1.5, lambda = -2.4, S = 5.6 the problem has more than one solution. From the standard exponential starting profile (L = 25) the zero-gradient system gives F'(0) = 2.5190, the published first branch, and the compatible system gives 0.6390; continuation in lambda from 0 takes the zero-gradient system to a different solution with F'(0) = 4.0383. Run python/literature_benchmark.py to print all three. The numerical stack is pinned in requirements-lock.txt (SymPy, pytest and pandas are given as minimum versions). The Chebyshev stability computation uses strict decaying conditions; earlier thresholds obtained with a relaxed far-field condition are withdrawn.
 
 Verification checks (python/verification_checks.py, outputs in data/verification/). These checks supplement the main tables and figures.
 - Near-boundary offsets: lambda = (1 - eps) lambda_c with eps from 1e-1 to 1e-5 for the eleven cases. All eleven converged to eps = 3e-5 or 1e-5 (tolerance 1e-8, else 1e-6); six cases did not converge at eps = 1e-5. F'(0) scales as eps^(-0.50 to -0.51) between eps = 1e-3 and the smallest offset, so the wall shear resultant decreases roughly as eps^(1/2). The exponent agrees with the local analysis in python/local_wall_analysis.py (data/verification/local_wall_scaling.csv): F'(0) ~ eps^(-1/2), wall shear resultant ~ eps^(1/2).
@@ -35,3 +35,8 @@ Run time of the optional script is about an hour on two cores.
 | Interior dip for K = -0.02, S = 0 | `python python/make_wall_minimum_figure.py` (about 5 minutes) | `figures/wall_minimum.pdf`, `data/verification/wall_dip_K002_S0.csv`; wall is not the minimum for 0.16 to 0.64 lambda_c (depth at most 0.19), and is the minimum again beyond |
 
 `python python/run_all.py` runs the default steps including `pdms_flow.py`; `python python/run_all.py --full` adds the long checks.
+
+
+Regeneration. `python/run_all.py` runs the default tables and primary figures only. Run `literature_benchmark.py`, `make_design_envelope.py`, `make_stability_uncertainty_figures.py` and `stability_extension.py` separately (see the table in README.md). requirements.txt gives minimum versions; an exact-version file for the numerical stack is in requirements-lock.txt.
+
+Contracting-disk torque with measured PDMS inputs: `python python/make_torque_figure.py` writes `data/torque_contracting.csv` and `figures/torque_contracting.pdf` (also run by `run_all.py`). PDMS 600 torque changes sign at lambda = -0.213.

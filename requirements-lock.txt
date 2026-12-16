@@ -1,0 +1,5 @@
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+# also used by the authors' symbolic and test scripts (not installed in the environment that produced this lock; install the latest compatible release):
+# sympy>=1.13  pytest>=8.0  pandas>=2.0

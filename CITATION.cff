@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Code and data for: Pressure-Compatible Reiner-Rivlin Flow over a Shrinking Rotating Disk: A Rheometry-Linked Regularity Criterion and Wall-Shear Effects"
-doi: "10.5281/zenodo.24757001"
+title: "Code and data for: Wall impasse and torque loss in pressure-compatible Reiner-Rivlin swirling flow over contracting surfaces"
+doi: "10.5281/zenodo.24757000"
 license: MIT
 repository-code: "https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid"
-url: "https://doi.org/10.5281/zenodo.24757001"
+url: "https://doi.org/10.5281/zenodo.24757000"
 authors:
   - family-names: "Madhyannapu"
     given-names: "Sri Venkata Durga Sudarsan"
