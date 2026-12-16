@@ -1,3 +1,5 @@
+# python python/run_all.py (default workflow), started 2026-12-16 09:30:18 UTC
+# Python 3.13.18, NumPy 2.5.3, SciPy 1.18.1, Matplotlib 3.11.2, SymPy 1.14.0
 running primary_results.py
 (-0.5, np.float64(1.2606063656633582), np.float64(-0.8303080766660476), np.float64(1.207586660761796), np.float64(1.67039309696337), np.float64(-0.9430915267328833), np.float64(1.5345899207130462))
 (-1.0, np.float64(2.0212918500643284), np.float64(0.2893414606432206), np.float64(1.2251375925315924), np.float64(2.7718919744256123), np.float64(-0.03810890286879502), np.float64(1.6632923574316913))
@@ -74,3 +76,44 @@ running pdms_flow.py
 ('PDMS 600', 0.069, -2.1677, -0.231, -0.2, np.float64(4.270469661056254), np.float64(-0.014170289776135483), np.float64(0.5676357783846607), np.float64(0.037197390263438664), 'yes')
 ('PDMS 600', 0.069, -2.1677, -0.231, -0.22, np.float64(7.2931958474791125), np.float64(0.006157966704046593), np.float64(0.33703671714477207), np.float64(-0.017293077405934176), 'yes')
 ('PDMS 600', 0.069, -2.1677, -0.231, -0.23, np.float64(29.43075402974907), np.float64(0.005755581377208734), np.float64(0.08412756921669334), np.float64(-0.01675222392361075), 'yes')
+running make_torque_figure.py
+Newtonian K=0.00000 lambda=0.000 C=0.61592
+Newtonian K=0.00000 lambda=-0.050 C=0.55973
+Newtonian K=0.00000 lambda=-0.099 C=0.50207
+Newtonian K=0.00000 lambda=-0.201 C=0.37987
+PDMS 100 K=-0.04555 lambda=0.000 C=0.61727
+PDMS 100 K=-0.04555 lambda=-0.050 C=0.55832
+PDMS 100 K=-0.04555 lambda=-0.099 C=0.49842
+PDMS 100 K=-0.04555 lambda=-0.201 C=0.37337
+PDMS 600 K=-2.16770 lambda=0.000 C=0.26484
+PDMS 600 K=-2.16770 lambda=-0.050 C=0.16082
+PDMS 600 K=-2.16770 lambda=-0.099 C=0.08113
+PDMS 600 K=-2.16770 lambda=-0.201 C=0.00170
+PDMS 600 torque changes sign at lambda=-0.2130, lambda/lambda_c=0.923
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+
+Table values at exact lambda (C_M):
+Newtonian 0e+00:0.61592 -5e-02:0.55943 -1e-01:0.50146 -1e-01:0.44198 -2e-01:0.38095
+PDMS 100 0e+00:0.61727 -5e-02:0.55801 -1e-01:0.49779 -1e-01:0.43661 -2e-01:0.37446
+PDMS 600 0e+00:0.26484 -5e-02:0.16034 -1e-01:0.08043 -1e-01:0.02706 -2e-01:0.00188
+running torque_reversal.py
+0.0 30.0 -0.4861  sign change
+0.0 45.0 -0.4861  sign change
+-0.1 30.0 -0.4850 0.097 sign change
+-0.1 45.0 -0.4850 0.097 sign change
+-0.25 30.0 -0.4803 0.240 sign change
+-0.25 45.0 -0.4803 0.240 sign change
+-0.5 30.0 -0.4605 0.460 sign change
+-0.5 45.0 -0.4605 0.460 sign change
+-1.0 30.0 -0.3748 0.750 sign change
+-1.0 45.0 -0.3748 0.750 sign change
+-1.5 30.0 -0.2883 0.865 sign change
+-1.5 45.0 -0.2883 0.865 sign change
+-2.0 30.0 -0.2283 0.913 sign change
+-2.0 45.0 -0.2283 0.913 sign change
+-2.5 30.0 -0.1876 0.938 sign change
+-2.5 45.0 -0.1876 0.938 sign change
+-3.0 30.0 -0.1587 0.952 sign change
+-3.0 45.0 -0.1587 0.952 sign change
+# exit code 0, wall time 338 s, finished 2026-12-16 09:35:56 UTC

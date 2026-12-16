@@ -88,7 +88,9 @@ def fig_stability():
         a.set_title(r"$K=%+.1f,\ S=1.5$" % Kv, fontsize=9)
     ax[0].legend(frameon=False, loc="upper right")
     fig.tight_layout()
-    fig.savefig(os.path.join(FIG, "stability_corrected.pdf"))
+    # quick-look curves on the default grid (N = 80); Fig. 4 of the manuscript, stability_corrected.pdf,
+    # is written by make_stability_uncertainty_figures.py with the extended K = +0.3 branch
+    fig.savefig(os.path.join(FIG, "stability_default_grid.pdf"))
     csv.writer(open(os.path.join(DATA, "compatible_growth_rate_curves.csv"), "w", newline="")).writerows(
         [("K", "closure", "lambda", "largest_growth_rate")] + out)
 
