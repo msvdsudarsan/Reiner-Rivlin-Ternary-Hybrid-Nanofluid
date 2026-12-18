@@ -1,13 +1,46 @@
-# Reiner-Rivlin rotating-disk computational archive
+# Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk
 
-Code and data for the manuscript "Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk".
+Python code, data and figures for the research article of the same title by
+S. V. D. S. Madhyannapu, K. Subbarao, T. Prasanna Kumar, P. K. Cintaginjala, P. Dhanalakshmi and G. Shireesha.
+The manuscript has been prepared for journal submission; it is not included here and will be linked after publication.
 
-Repository: https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid
-Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.24757000
+Archived version (Zenodo): https://doi.org/10.5281/zenodo.24757000
 
-## What is computed
+## What the paper is about
 
-The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, shrinking disk, with the pressure field that satisfies all three momentum components (compatible closure) and with the common zero-gradient closure for comparison. The dimensionless cross-viscosity is K = Psi_2 Omega / eta_0.
+The paper studies steady swirling flow of a Reiner-Rivlin fluid above a rotating disk whose surface stretches or contracts radially (parameter lambda, negative for contraction) and may carry suction S.
+The Reiner-Rivlin law adds a cross-viscosity term to the Newtonian stress; its size is measured by the dimensionless group K = Psi_2 Omega / eta_0, where Psi_2 is the second normal-stress coefficient, Omega the rotation rate and eta_0 the zero-shear viscosity.
+Measured second normal-stress coefficients are mostly negative, so K < 0 is the physically indicated case.
+
+Two questions are examined.
+
+1. **Momentum balance.** In the two semi-infinite disk formulations examined, the pressure depends on the axial coordinate only, and the axial momentum equation is then not satisfied. The paper derives a von Karman reduction with a radial pressure gradient that satisfies all three momentum components (the *compatible* closure) and compares it with the earlier *zero-gradient* closure.
+2. **Existence.** In the reduced equations a factor 1 - 2KF multiplies the highest derivatives. For K < 0 it vanishes at the wall when lambda = 1/(2K). The paper shows what this means for the wall shear, the torque and the stability of the flow.
+
+## Main results
+
+- The two closures give different wall stresses: the radial wall shear differs by a factor of 1.85 at K = 0.3, lambda = 0.5, S = 0.5, and the wall shear resultant by up to a factor of 3.4 near the boundary at K = -0.2, S = 1.5.
+- For K < 0, the branch connected to Newtonian flow is regular for lambda > lambda_c = 1/(2K) under a wall-minimum condition F(eta) >= F(0). This condition holds in the computed cases but is not proved. Near lambda_c the wall derivative F'(0) grows as (1 - 2K lambda)^(-1/2), confirmed in eleven continuation cases.
+- Without suction, the computed torque on a contracting disk changes sign at lambda = -0.486 in the Newtonian limit. Negative cross-viscosity brings this sign change forward in every computed case; for measured inputs of the most viscous of four PDMS samples (K = -2.1677, lambda_c = -0.231) it occurs at lambda = -0.213.
+- At K = 0.3, S = 1.5, the zero-gradient closure loses stability to similarity-preserving perturbations at lambda = -1.605, whereas the compatible branch remains stable to lambda = -3.40.
+- A design envelope, Omega |lambda| < 1/(2 tau_2), gives the admissible product of rotation rate and contraction rate for measured PDMS inputs, two other fluid classes and the assumed laboratory fluid.
+- An assumed laboratory disk (K = -0.0314) shows that a second normal-stress coefficient of this size changes the torque by about 0.17 per cent and the axial entrainment by about 1.78 per cent.
+
+All rheological inputs are taken from published measurements (Di Landro et al. 2003 for PDMS; Maklad and Poole 2021 for the survey values). No torque in this flow has been measured, so the examples are model predictions, not experimental validation.
+
+## Repository contents
+
+| Folder | Contents |
+|---|---|
+| `python/` | solver, result scripts, figure scripts, symbolic derivation |
+| `data/` | CSV output behind every table and figure; `data/verification/` holds the longer checks |
+| `figures/` | figures as produced by the scripts (PDF) |
+| `tests/` | automated tests (`pytest`) |
+| `logs/` | output of one full default run |
+
+`python/compatible_model.py` holds the solver (`scipy.integrate.solve_bvp` with continuation in lambda) and the Chebyshev collocation used for the stability computation.
+
+## What each script computes
 
 | Quantity | Script | Output |
 |---|---|---|
@@ -31,33 +64,6 @@ The steady von Karman flow of a Reiner-Rivlin fluid over a rotating, permeable, 
 | Contraction rate of torque sign change against K | `python/torque_reversal.py` | `data/torque_reversal.csv` |
 | Symbolic derivation | `python/symbolic_derivation/pressure_compatibility.py`, `second_order_check.py` | printed |
 
-`python/compatible_model.py` holds the solver (`solve_bvp` with continuation) and the Chebyshev stability computation.
-
-## Run
-
-```
-pip install -r requirements.txt
-python python/run_all.py
-python -m pytest tests
-```
-
-The default run executes seven scripts and takes about six minutes on four cores; `logs/run_all.log` is the output of one such run. `python python/run_all.py --full` adds the long checks.
-
-## Notes
-
-`REPRODUCIBILITY_REPORT.md` lists what was run and what agreed. `REFERENCE_VERIFICATION.md` and `data/reference_audit_ledger.csv` record how the citations were checked. The code is released under the MIT licence.
-
-## Archive
-
-This release is archived on Zenodo: https://doi.org/10.5281/zenodo.24757000
-
-
-## Stability extension for K = 0.3 (added for the International Journal of Non-Linear Mechanics version)
-
-`python/stability_extension.py` sweeps the compatible branch at K = 0.3, S = 1.5 towards its termination near lambda = -3.5 at several Chebyshev resolutions.
-A positive eigenvalue appears close to termination, but its onset moves with N (first grid point of step 0.02 with a positive eigenvalue: -3.34, -3.36, -3.38, -3.42, -3.44 for N = 80, 100, 140, 200, 260),
-so it is treated as a discretisation artefact. The converged result is quoted only for lambda >= -3.40 (N = 200, eta_inf = 40). Output: `data/stability_extension.csv`, `data/growth_rate_curves_extended.csv`.
-
 ## Where each table and figure of the manuscript comes from
 
 | Manuscript item | Script |
@@ -75,4 +81,36 @@ so it is treated as a discretisation artefact. The converged result is quoted on
 | Table 7 and Fig. 6 (torque on a contracting disk, PDMS inputs) | `python/make_torque_figure.py` |
 | Table 8 (contraction rate of torque sign change) | `python/torque_reversal.py` |
 
-Note on the repository name: it refers to an earlier project. Everything in this archive belongs to the manuscript named above.
+## Stability extension for K = 0.3
+
+`python/stability_extension.py` sweeps the compatible branch at K = 0.3, S = 1.5 towards its termination near lambda = -3.5 at several Chebyshev resolutions.
+A positive eigenvalue appears close to termination, but its onset moves with the resolution N (first grid point with a positive eigenvalue: -3.34, -3.36, -3.38, -3.42, -3.44 for N = 80, 100, 140, 200, 260), so it is treated as a discretisation effect. The converged result is quoted only for lambda >= -3.40 (N = 200, eta_inf = 40). Output: `data/stability_extension.csv`, `data/growth_rate_curves_extended.csv`.
+
+## How to run
+
+The archived results were produced with Python 3.13 (exact versions in `ENVIRONMENT_USED.txt` and `requirements-lock.txt`).
+
+```
+pip install -r requirements.txt
+python python/run_all.py
+python -m pytest tests
+```
+
+The default run executes seven scripts and takes about six minutes on four cores; `logs/run_all.log` is the output of one such run. `python python/run_all.py --full` adds the long wall-minimum and verification checks, which take from about ten minutes to about an hour each.
+
+## Checks
+
+`REPRODUCIBILITY_REPORT.md` lists what was run and what agreed: the Newtonian limit, the residual of the three momentum equations for both closures, the wall-minimum grid of 56 (K, S) cases, the torque sign change and the literature benchmark. The term-by-term agreement of the reduction with the corrected two-disk equations of Noor-e-Sakha and Mustafa (2025) is shown in the article.
+`REFERENCE_VERIFICATION.md` and `data/reference_audit_ledger.csv` record how the cited values were checked.
+
+## How to cite
+
+Please cite the archived version:
+
+Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk. Zenodo. https://doi.org/10.5281/zenodo.24757000
+
+`CITATION.cff` gives the same entry in machine-readable form.
+
+## Licence
+
+MIT License (see `LICENSE`).
