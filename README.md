@@ -21,12 +21,12 @@ Two questions are examined.
 
 - The two closures give different wall stresses: the radial wall shear differs by a factor of 1.85 at K = 0.3, lambda = 0.5, S = 0.5, and near the boundary at K = -0.2, S = 1.5 the wall shear resultant is up to 3.4 times the zero-gradient value.
 - For K < 0, the branch connected to Newtonian flow is regular for lambda > lambda_c = 1/(2K) under a wall-minimum condition F(eta) >= F(0). The condition was verified on approach to lambda_c in the eleven continuation cases and a wider grid of 56 cases, but it is not proved in general; at intermediate contraction it fails for K = -0.02, S = 0, where an interior minimum occurs. Near lambda_c the wall derivative F'(0) grows as (1 - 2K lambda)^(-1/2), confirmed in eleven continuation cases.
-- Without suction, the computed torque on a contracting disk changes sign at lambda = -0.486 in the Newtonian limit. Negative cross-viscosity brings this sign change forward in every computed case; for measured inputs of the most viscous of four PDMS samples (K = -2.1677, lambda_c = -0.231) it occurs at lambda = -0.213.
+- Without suction, the computed torque on a contracting disk changes sign at lambda = -0.486 in the Newtonian limit. Negative cross-viscosity brings this sign change forward in every computed case; for inputs derived from published rheological data on the most viscous of four PDMS samples (K = -2.1677, lambda_c = -0.231) it occurs at lambda = -0.213.
 - At K = 0.3, S = 1.5, the compatible branch remains stable to lambda = -3.40, whereas the zero-gradient closure, which violates the axial momentum balance, loses stability to similarity-preserving perturbations at lambda = -1.605.
-- A necessary wall-screen bound, Omega |lambda| < 1/(2 tau_2), limits the product of rotation rate and contraction rate for measured PDMS inputs, two other fluid classes and the assumed laboratory fluid; lying below it does not by itself prove regularity of the whole profile.
+- A necessary wall-screen bound, Omega |lambda| < 1/(2 tau_2), limits the product of rotation rate and contraction rate for PDMS-derived inputs, two other fluid classes and the assumed laboratory fluid; lying below it does not by itself prove regularity of the whole profile.
 - An assumed laboratory disk (K = -0.0314) shows that a second normal-stress coefficient of this size changes the torque by about 0.17 per cent and the axial entrainment by about 1.78 per cent.
 
-The PDMS inputs are published measurements (Di Landro et al. 2003); the polymeric and wormlike-micellar class values are literature-based estimates from the survey of Maklad and Poole (2021), and the laboratory-disk example uses assumed inputs. No torque in this flow has been measured, so the examples are model predictions, not experimental validation.
+The PDMS inputs are derived from published rheological data (Di Landro et al. 2003): |Psi_2| is taken from their tables and eta_0 is estimated from the low-frequency plateau of their complex-viscosity curves; the polymeric and wormlike-micellar class values are literature-based estimates from the survey of Maklad and Poole (2021), and the laboratory-disk example uses assumed inputs. No torque in this flow has been measured, so the examples are model predictions, not experimental validation.
 
 ## Repository contents
 
@@ -55,12 +55,12 @@ The PDMS inputs are published measurements (Di Landro et al. 2003); the polymeri
 | Fig. 1 and quick-look figures | `python/make_primary_figures.py` | `figures/negative_K_boundary.pdf`, `figures/regime_map.pdf`, `figures/regularity_collapse.pdf`, `figures/stability_default_grid.pdf` |
 | Assumed laboratory disk | `python/application_example.py` | printed |
 | Rheometry workflow (synthetic inputs) | `python/rheometry_workflow.py` | printed |
-| Flow for the measured PDMS inputs at 300 rpm | `python/pdms_flow.py` | `data/pdms_flow.csv` |
+| Flow for the PDMS-derived inputs at 300 rpm | `python/pdms_flow.py` | `data/pdms_flow.csv` |
 | Wall-minimum check on a 56-case (K, S) grid | `python/wall_minimum_grid.py` (optional, about 10 minutes) | `data/verification/wall_minimum_grid.csv` |
 | Onset of the interior minimum of F for small \|K\| without suction | `python/wall_min_onset.py` (optional) | `data/verification/wall_min_onset.csv` |
 | Follow-up of the 13 grid cases that stopped early (all reach 0.99 lambda_c, or 0.981 for one) | `python/wall_minimum_followup.py` (optional, about 30 minutes) | `data/verification/wall_minimum_followup.csv` |
 | Wall-minimum figure for K = -0.02, S = 0 (interior dip between 0.16 and 0.64 lambda_c) | `python/make_wall_minimum_figure.py` (optional, about 5 minutes) | `figures/wall_minimum.pdf`, `data/verification/wall_dip_K002_S0.csv` |
-| Torque on a contracting disk with measured PDMS inputs (torque table and Fig. 6) | `python/make_torque_figure.py` | `data/torque_contracting.csv`, `figures/torque_contracting.pdf` |
+| Torque on a contracting disk with PDMS-derived inputs (torque table and Fig. 6) | `python/make_torque_figure.py` | `data/torque_contracting.csv`, `figures/torque_contracting.pdf` |
 | Contraction rate of torque sign change against K | `python/torque_reversal.py` | `data/torque_reversal.csv` |
 | Symbolic derivation | `python/symbolic_derivation/pressure_compatibility.py`, `second_order_check.py` | printed |
 

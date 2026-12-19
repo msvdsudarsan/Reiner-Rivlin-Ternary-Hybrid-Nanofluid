@@ -27,7 +27,7 @@ Run time of the optional script is about an hour on two cores.
 
 | Check | Command | Result |
 |---|---|---|
-| Flow for the four measured PDMS inputs at 300 rpm, S = 0 | `python python/pdms_flow.py` | `data/pdms_flow.csv`; PDMS 20, 30, 100 within 0.25 per cent of the Newtonian G'(0); PDMS 600 reaches lambda = -0.23 |
+| Flow for the four PDMS-derived inputs at 300 rpm, S = 0 | `python python/pdms_flow.py` | `data/pdms_flow.csv`; PDMS 20, 30, 100 within 0.25 per cent of the Newtonian G'(0); PDMS 600 reaches lambda = -0.23 |
 | Wall-minimum grid, 56 cases of (K, S) | `python python/wall_minimum_grid.py` (about 10 minutes) | `data/verification/wall_minimum_grid.csv`; 43 cases reach 0.99 lambda_c with the wall as minimum of F; the other 13 stopped early and are followed up below |
 | Onset of the interior minimum | `python python/wall_min_onset.py` | `data/verification/wall_min_onset.csv` |
 | Follow-up of the 13 early-stopped cases | `python python/wall_minimum_followup.py` (about 30 minutes) | `data/verification/wall_minimum_followup.csv`; 12 reach 0.99 lambda_c, K = -0.02, S = 1 reaches 0.981 (time limit); wall is the minimum at the last point in all 13 |
@@ -37,6 +37,6 @@ Run time of the optional script is about an hour on two cores.
 
 Regeneration. Four scripts are run separately (see the table in README.md): `literature_benchmark.py`, `make_design_envelope.py` (Fig. 2), `make_stability_uncertainty_figures.py` (Figs. 3 and 4, about 70 s on four cores) and `stability_extension.py`. Run from `python/`, `make_stability_uncertainty_figures.py` reproduced the archived Figs. 3 and 4 for this report; the extended growth rates agree with `data/growth_rate_curves_extended.csv` to 1e-4. `make_primary_figures.py` writes its quick-look stability curves on the default grid to `figures/stability_default_grid.pdf` and leaves Fig. 4 unchanged. requirements.txt gives minimum versions; an exact-version file for the numerical stack is in requirements-lock.txt.
 
-Contracting-disk torque with measured PDMS inputs: `python python/make_torque_figure.py` (part of the default run) writes `data/torque_contracting.csv` and `figures/torque_contracting.pdf`. The torque coefficient C_M = -(1 - 2K lambda) G'(0) is positive when the fluid resists the rotation; for PDMS 600 it changes sign at lambda = -0.213.
+Contracting-disk torque with PDMS-derived inputs: `python python/make_torque_figure.py` (part of the default run) writes `data/torque_contracting.csv` and `figures/torque_contracting.pdf`. The torque coefficient C_M = -(1 - 2K lambda) G'(0) is positive when the fluid resists the rotation; for PDMS 600 it changes sign at lambda = -0.213.
 
 Torque sign change against K: `python python/torque_reversal.py` (part of the default run) writes `data/torque_reversal.csv`. Newtonian value lambda = -0.4861; all nine values agree to four decimals for domain lengths 30 and 45. `tests/test_torque_reversal.py` checks the Newtonian and PDMS 600 values.
