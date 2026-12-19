@@ -26,7 +26,7 @@ Two questions are examined.
 - A necessary wall-screen bound, Omega |lambda| < 1/(2 tau_2), limits the product of rotation rate and contraction rate for measured PDMS inputs, two other fluid classes and the assumed laboratory fluid; lying below it does not by itself prove regularity of the whole profile.
 - An assumed laboratory disk (K = -0.0314) shows that a second normal-stress coefficient of this size changes the torque by about 0.17 per cent and the axial entrainment by about 1.78 per cent.
 
-All rheological inputs are taken from published measurements (Di Landro et al. 2003 for PDMS; Maklad and Poole 2021 for the survey values). No torque in this flow has been measured, so the examples are model predictions, not experimental validation.
+The PDMS inputs are published measurements (Di Landro et al. 2003); the polymeric and wormlike-micellar class values are literature-based estimates from the survey of Maklad and Poole (2021), and the laboratory-disk example uses assumed inputs. No torque in this flow has been measured, so the examples are model predictions, not experimental validation.
 
 ## Repository contents
 

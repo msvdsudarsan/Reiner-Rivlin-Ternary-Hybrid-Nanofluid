@@ -21,7 +21,7 @@ Verification checks (python/verification_checks.py, outputs in data/verification
 Run time of the optional script is about an hour on two cores.
 
 - Parameter switching (python/parameter_continuation.py, data/verification/parameter_switch_continuation.csv): F'(0) imposed and lambda unknown, for the eleven cases. |lambda| increased monotonically with F'(0) in all cases (58-90 steps; F'(0) up to 125-625; eps down to 5e-5-1.6e-3). No fold over this range; a turning point beyond it is not excluded.
-- Design envelope (python/make_design_envelope.py, figures/design_envelope.pdf): admissible product Omega|lambda| < 1/(2 tau_2).
+- Design envelope (python/make_design_envelope.py, figures/design_envelope.pdf): necessary wall-screen condition Omega|lambda| < 1/(2 tau_2); passing this screen alone does not establish regularity of the whole profile.
 
 ## Added checks
 
