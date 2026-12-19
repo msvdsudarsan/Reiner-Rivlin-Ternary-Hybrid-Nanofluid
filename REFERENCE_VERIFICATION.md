@@ -1,6 +1,6 @@
 # Reference verification
 
-`data/reference_audit_ledger.csv` lists the 15 works cited in the manuscript or
+`data/reference_audit_ledger.csv` lists the 17 works cited in the manuscript or
 its supplementary material, with the level of checking reached for each and the
 statement it supports.
 
