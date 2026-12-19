@@ -1,5 +1,5 @@
 """Design envelope: admissible region Omega*|lambda| < 1/(2 tau2) for the fluids of Section 4.
-tau2 values: PDMS from the measured eta_0 and |Psi_2| quoted in the text (Di Landro et al. 2003),
+tau2 values: PDMS from eta_0 (estimated from the published viscosity curves) and the tabulated |Psi_2| quoted in the text (Di Landro et al. 2003),
 class estimates from chi*Psi1/eta0, assumed fluid from the worked example."""
 import os
 import numpy as np

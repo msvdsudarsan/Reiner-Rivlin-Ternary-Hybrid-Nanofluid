@@ -1,4 +1,4 @@
-"""Pressure-compatible Reiner-Rivlin flow for the measured PDMS inputs of Table 'design' at 300 rpm, S = 0."""
+"""Pressure-compatible Reiner-Rivlin flow for the PDMS-derived inputs (published rheological data) of Table 'design' at 300 rpm, S = 0."""
 import csv, os
 import numpy as np
 from compatible_model import solve

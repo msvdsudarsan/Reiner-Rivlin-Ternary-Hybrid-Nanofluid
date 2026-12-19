@@ -1,4 +1,4 @@
-"""Torque coefficient C = -(1 - 2 K lambda) G'(0) on a contracting disk (S = 0) for Newtonian fluid and two measured PDMS inputs
+"""Torque coefficient C = -(1 - 2 K lambda) G'(0) on a contracting disk (S = 0) for Newtonian fluid and two PDMS-derived inputs (published rheological data)
 at 300 rpm. Writes data/torque_contracting.csv, figures/torque_contracting.pdf and prints the values quoted in the manuscript."""
 import csv, os
 import numpy as np

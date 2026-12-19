@@ -1,7 +1,7 @@
 """Regression test for the contracting-disk torque sign change (S = 0, compatible closure).
 
 The shrinking rate lambda_T at which G'(0) = 0 is checked against the values reported in
-the manuscript: -0.4861 for a Newtonian fluid and about -0.213 for the measured PDMS 600
+the manuscript: -0.4861 for a Newtonian fluid and about -0.213 for the PDMS 600 inputs
 inputs (K = -2.1677). The Newtonian value is also required to agree for domain lengths
 eta_inf = 30 and 45.
 """
