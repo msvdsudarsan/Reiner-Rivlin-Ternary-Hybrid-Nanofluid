@@ -4,7 +4,7 @@ Python code, data and figures for the research article of the same title by
 S. V. D. S. Madhyannapu, K. Subbarao, T. Prasanna Kumar, P. K. Cintaginjala, P. Dhanalakshmi and G. Shireesha.
 The manuscript has been prepared for journal submission; it is not included here and will be linked after publication.
 
-Archived version (Zenodo): https://doi.org/10.5281/zenodo.24757000
+Archived version (Zenodo, release v4.0.0): https://doi.org/10.5281/zenodo.25428829
 
 ## What the paper is about
 
@@ -107,7 +107,7 @@ The default run executes seven scripts and takes about six minutes on four cores
 
 Please cite the archived version:
 
-Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk. Zenodo. https://doi.org/10.5281/zenodo.24757000
+Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk (version v4.0.0). Zenodo. https://doi.org/10.5281/zenodo.25428829
 
 `CITATION.cff` gives the same entry in machine-readable form.
 

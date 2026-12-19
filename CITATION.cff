@@ -1,10 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Code and data for: Wall impasse and early torque reversal in pressure-compatible cross-viscous swirling flow over a contracting disk"
-doi: "10.5281/zenodo.24757000"
+version: "v4.0.0"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.25428829"
 license: MIT
 repository-code: "https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid"
-url: "https://doi.org/10.5281/zenodo.24757000"
+url: "https://doi.org/10.5281/zenodo.25428829"
 authors:
   - family-names: "Madhyannapu"
     given-names: "Sri Venkata Durga Sudarsan"
