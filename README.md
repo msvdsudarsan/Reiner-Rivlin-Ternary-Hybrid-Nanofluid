@@ -4,6 +4,8 @@ Python code, data and figures for the research article of the same title by
 S. V. D. S. Madhyannapu, K. Subbarao, T. Prasanna Kumar, P. K. Cintaginjala, P. Dhanalakshmi and G. Shireesha.
 The manuscript has been prepared for journal submission; it is not included here and will be linked after publication.
 
+Source repository (GitHub): https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid
+
 Archived version (Zenodo, release v4.0.0): https://doi.org/10.5281/zenodo.25428829
 
 ## What the paper is about
