@@ -63,7 +63,7 @@ The PDMS inputs are derived from published rheological data (Di Landro et al. 20
 | Onset of the interior minimum of F for small \|K\| without suction | `python/wall_min_onset.py` (optional) | `data/verification/wall_min_onset.csv` |
 | Follow-up of the 13 grid cases that stopped early (all reach 0.99 lambda_c, or 0.981 for one) | `python/wall_minimum_followup.py` (optional, about 30 minutes) | `data/verification/wall_minimum_followup.csv` |
 | Wall-minimum figure for K = -0.02, S = 0 (interior dip between 0.16 and 0.64 lambda_c) | `python/make_wall_minimum_figure.py` (optional, about 5 minutes) | `figures/wall_minimum.pdf`, `data/verification/wall_dip_K002_S0.csv` |
-| Torque on a contracting disk with PDMS-derived inputs (Fig. 3 and Supplementary Table S7) | `python/make_torque_figure.py` | `data/torque_contracting.csv`, `figures/torque_contracting.pdf` |
+| Torque on a contracting disk with PDMS-derived inputs (Fig. 3 and Supplementary Table S8) | `python/make_torque_figure.py` | `data/torque_contracting.csv`, `figures/torque_contracting.pdf` |
 | Contraction rate of torque sign change against K | `python/torque_reversal.py` | `data/torque_reversal.csv` |
 | Symbolic derivation | `python/symbolic_derivation/pressure_compatibility.py`, `second_order_check.py` | printed |
 
@@ -80,10 +80,10 @@ The manuscript has three figures and three tables; the other items are in the Su
 | Table 2 (contraction rate of torque sign change) | `python/torque_reversal.py` |
 | Table 3 (necessary wall-screen bound) | `python/make_design_envelope.py`, `python/pdms_flow.py` |
 | Supplementary Table S2 (wall shear, two closures) | `python/primary_results.py` |
-| Supplementary Fig. S4 and Table S5 (design envelope, chi = -N2/N1 values) | `python/make_design_envelope.py`; literature values, no script |
-| Supplementary Fig. S5 (uncertainty propagation) | `python/make_stability_uncertainty_figures.py` |
-| Supplementary Fig. S6 (wall minimum, K = -0.02, S = 0) | `python/make_wall_minimum_figure.py` |
-| Supplementary Tables S6 and S7 (assumed laboratory disk, PDMS torque) | `python/application_example.py`, `python/make_torque_figure.py` |
+| Supplementary Fig. S2 and Table S6 (design envelope, chi = -N2/N1 values) | `python/make_design_envelope.py`; literature values, no script |
+| Supplementary Fig. S3 (uncertainty propagation) | `python/make_stability_uncertainty_figures.py` |
+| Supplementary Fig. S4 (wall minimum, K = -0.02, S = 0) | `python/make_wall_minimum_figure.py` |
+| Supplementary Tables S7 and S8 (assumed laboratory disk, PDMS torque) | `python/application_example.py`, `python/make_torque_figure.py` |
 | Literature benchmark, K = 1.5, lambda = -2.4, S = 5.6 | `python/literature_benchmark.py` (2.5190 / 4.0383 / 0.6390, see REPRODUCIBILITY_REPORT.md) |
 
 ## Stability extension for K = 0.3
