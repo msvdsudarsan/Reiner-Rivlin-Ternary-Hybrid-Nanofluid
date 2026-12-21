@@ -111,7 +111,7 @@ The default run executes seven scripts and takes about six minutes on four cores
 
 Please cite the archived version:
 
-Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Pressure-compatible similarity reduction for Reiner–Rivlin flow over a contracting rotating disk: regularity and wall-torque reversal (version v5.0.0). Zenodo.
+Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Pressure-compatible similarity reduction for Reiner–Rivlin flow over a contracting rotating disk: regularity and wall-torque reversal (version v5.0.0). Zenodo. https://doi.org/10.5281/zenodo.25501371
 
 `CITATION.cff` gives the same entry in machine-readable form.
 
