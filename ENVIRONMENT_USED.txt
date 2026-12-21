@@ -1,5 +1,8 @@
+Python, NumPy, SciPy, Matplotlib, SymPy, pytest and pandas versions with which the benchmark, stability, figure and symbolic scripts and the automated tests were last run (see requirements-lock.txt). The seven automated tests and the two symbolic scripts were run in this environment on 21 December 2026.
 python 3.13.18
 numpy 2.5.3
 scipy 1.18.1
 matplotlib 3.11.2
-Python, NumPy, SciPy and Matplotlib versions with which the benchmark, stability and figure scripts were last run (see requirements-lock.txt). SymPy, pytest and pandas were not installed in that environment.
+sympy 1.14.0
+pytest 9.1.1
+pandas 3.0.5
