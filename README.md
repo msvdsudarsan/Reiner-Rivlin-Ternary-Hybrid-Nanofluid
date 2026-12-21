@@ -88,7 +88,7 @@ The manuscript has three figures and three tables; the other items are in the Su
 ## Stability extension for K = 0.3
 
 `python/stability_extension.py` sweeps the compatible branch at K = 0.3, S = 1.5 towards its termination near lambda = -3.5 at several Chebyshev resolutions.
-A positive eigenvalue appears close to termination, but its onset moves with the resolution N (first grid point with a positive eigenvalue: -3.34, -3.36, -3.38, -3.42, -3.44 for N = 80, 100, 140, 200, 260), and a single collocation scheme cannot tell a discretisation effect from a genuine instability, so this eigenvalue is left unresolved. The stability result is stated only for lambda >= -3.40, where all resolutions agree (N = 200, eta_inf = 40). Output: `data/stability_extension.csv`, `data/growth_rate_curves_extended.csv`.
+A positive eigenvalue appears close to termination, but its onset moves with the resolution N (first grid point with a positive eigenvalue: -3.34, -3.36, -3.38, -3.42, -3.44 for N = 80, 100, 140, 200, 260), and a single collocation scheme cannot tell a discretisation effect from a genuine instability, so this eigenvalue is left unresolved. The stability result is stated for lambda >= -3.32, where none of the five resolutions (N = 80 to 260) shows a crossing. Output: `data/stability_extension.csv`, `data/growth_rate_curves_extended.csv`.
 
 ## How to run
 
