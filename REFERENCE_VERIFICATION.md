@@ -1,7 +1,7 @@
 # Reference verification
 
-`data/reference_audit_ledger.csv` lists the 17 works cited in the manuscript or
-its supplementary material, with the level of checking reached for each and the
+`data/reference_audit_ledger.csv` lists the 18 works cited in the manuscript or
+its supplementary material, and the code archive of this work, with the level of checking reached for each and the
 statement it supports.
 
 A DOI that resolves is not treated as evidence that a work supports a claim.

@@ -53,6 +53,7 @@ The PDMS inputs are derived from published rheological data (Di Landro et al. 20
 | Parameter-switching continuation (fold check) | `python/parameter_continuation.py` (optional, long) | `data/verification/parameter_switch_continuation.csv` |
 | Design envelope for disk devices | `python/make_design_envelope.py` | `figures/design_envelope.pdf` |
 | Stability to similarity-preserving perturbations | `python/primary_results.py`, `python/make_primary_figures.py` | `data/compatible_stability.csv`, `data/compatible_growth_rate_curves.csv` |
+| Sensitivity of the growth rate to the Jacobian difference step (Supplementary S4) | `python/jacobian_step_check.py` | `data/verification/jacobian_step_check.csv` |
 | Comparison of the reduced equations with the corrected two-disk equations of Noor-e-Sakha and Mustafa (2025) | `python python/check_literature_mapping.py` | printed identities (axial r^2 term, radial equation, difference to the zero-gradient numerator) |
 | Fig. 1 and quick-look figures | `python/make_primary_figures.py` | `figures/negative_K_boundary.pdf`, `figures/regime_map.pdf`, `figures/regularity_collapse.pdf`, `figures/stability_default_grid.pdf` |
 | Assumed laboratory disk | `python/application_example.py` | printed |
