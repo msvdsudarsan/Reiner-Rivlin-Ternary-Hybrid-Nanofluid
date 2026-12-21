@@ -1,4 +1,4 @@
-# Contraction limit and early torque reversal of a rotating disk in a fluid with negative second normal-stress difference
+# Pressure-compatible similarity reduction for Reiner–Rivlin flow over a contracting rotating disk: regularity and wall-torque reversal
 
 Python code, data and figures for the research article of the same title by
 S. V. D. S. Madhyannapu, K. Subbarao, T. Prasanna Kumar, P. K. Cintaginjala, P. Dhanalakshmi and G. Shireesha.
@@ -111,7 +111,7 @@ The default run executes seven scripts and takes about six minutes on four cores
 
 Please cite the archived version:
 
-Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Contraction limit and early torque reversal of a rotating disk in a fluid with negative second normal-stress difference (version v5.0.0). Zenodo.
+Madhyannapu, S. V. D. S., Subbarao, K., Prasanna Kumar, T., Cintaginjala, P. K., Dhanalakshmi, P., & Shireesha, G. (2026). Code and data for: Pressure-compatible similarity reduction for Reiner–Rivlin flow over a contracting rotating disk: regularity and wall-torque reversal (version v5.0.0). Zenodo.
 
 `CITATION.cff` gives the same entry in machine-readable form.
 
