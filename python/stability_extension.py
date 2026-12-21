@@ -1,8 +1,9 @@
 """Extension of the K = 0.3 compatible-branch stability sweep towards termination.
 
 Reports the largest real part of the spectrum for several Chebyshev resolutions N.
-The onset of a positive eigenvalue near termination depends on N (discretisation artefact);
-only lambda >= -3.40 at N = 200, eta_inf = 40 is quoted as converged.
+The onset of a positive eigenvalue near termination depends on N; whether it is a
+discretisation effect or a genuine instability is left unresolved. No grid shows a
+crossing for lambda >= -3.32; the single grid N = 200, eta_inf = 40 is clean to -3.40.
 """
 import csv, os
 import numpy as np
