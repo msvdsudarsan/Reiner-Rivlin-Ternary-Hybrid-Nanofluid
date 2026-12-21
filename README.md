@@ -6,7 +6,7 @@ The manuscript has been prepared for submission to Applied Mathematics and Mecha
 
 Source repository (GitHub): https://github.com/msvdsudarsan/Reiner-Rivlin-Ternary-Hybrid-Nanofluid
 
-Archived versions (Zenodo): the DOI of release v5.0.0, which matches the manuscript above, is shown on its Zenodo record; the earlier release v4.0.0 is https://doi.org/10.5281/zenodo.25428829
+Archived versions (Zenodo): release v5.0.0, which matches the manuscript above, is https://doi.org/10.5281/zenodo.25501371; the earlier release v4.0.0 is https://doi.org/10.5281/zenodo.25428829
 
 ## What the paper is about
 
